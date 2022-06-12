@@ -7,3 +7,8 @@
 | `IOTA_APP_VERSION` | *see code below* |
 | `IOTA_APP_SIZE` | `sizeof build.ipa` |
 | `IOTA_TIMESTAMP` | `$CI_JOB_STARTED_AT` |
+
+```
+$ version=$(git tag -l --sort=-v:refname | head -n 1)
+$ version=${version/v/}
+```
